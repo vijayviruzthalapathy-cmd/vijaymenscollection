@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Vijay Dress Shop 👗</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 10px;
+      background: #f8f8f8;
+      text-align: center;
+    }
+    h1 {
+      color: #ff4d88;
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .product {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 10px;
+      margin: 10px;
+      width: 45%;
+      background: #fff;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    button {
+      padding: 10px 15px;
+      margin-top: 5px;
+      background: #ff4d88;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background: #e60073;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Vijay Dress Shop 👗</h1>
+<p>Click "Order Now" to buy your favorite dress!</p>
+
+<div class="products">
+  <div class="product">
+    <img src="dress1.jpg">
+    <h3>Red Dress</h3>
+    <p>₹1200</p>
+    <button onclick="order('Red Dress')">Order Now</button>
+  </div>
+
+  <div class="product">
+    <img src="dress2.jpg">
+    <h3>Blue Dress</h3>
+    <p>₹1500</p>
+    <button onclick="order('Blue Dress')">Order Now</button>
+  </div>
+
+  <div class="product">
+    <img src="dress3.jpg">
+    <h3>Green Dress</h3>
+    <p>₹1300</p>
+    <button onclick="order('Green Dress')">Order Now</button>
+  </div>
+
+  <div class="product">
+    <img src="dress4.jpg">
+    <h3>Purple Dress</h3>
+    <p>₹1400</p>
+    <button onclick="order('Purple Dress')">Order Now</button>
+  </div>
+
+  <div class="product">
+    <img src="dress5.jpg">
+    <h3>Pink Dress</h3>
+    <p>₹1250</p>
+    <button onclick="order('Pink Dress')">Order Now</button>
+  </div>
+
+  <div class="product">
+    <img src="dress6.jpg">
+    <h3>Yellow Dress</h3>
+    <p>₹1350</p>
+    <button onclick="order('Yellow Dress')">Order Now</button>
+  </div>
+
+  <div class="product">
+    <img src="dress7.jpg">
+    <h3>White Dress</h3>
+    <p>₹1500</p>
+    <button onclick="order('White Dress')">Order Now</button>
+  </div>
+
+  <div class="product">
+    <img src="dress8.jpg">
+    <h3>Black Dress</h3>
+    <p>₹1600</p>
+    <button onclick="order('Black Dress')">Order Now</button>
+  </div>
+</div>
+
+<script>
+function order(item){
+  let name = prompt("Enter your name:");
+  if(!name) return alert("Order cancelled!");
+  let mobile = prompt("Enter your mobile number:");
+  if(!mobile) return alert("Order cancelled!");
+  alert("Thank you " + name + "! Your order for " + item + " is received. We will contact you soon! 📦");
+}
+</script>
+
+</body>
+</html>
